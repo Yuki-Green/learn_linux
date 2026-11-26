@@ -1,7 +1,7 @@
-# {{LANG}} 学习模板 (learn-template)
+# linux学习模板 (learn-template)
 
 > 一个**可持续积累**的语言/技术学习仓库：每次学到新东西，就往这里加代码、笔记、记录。
-> 本仓库已附带 **C 语言** 的起步示例，学习其他语言时，复制 `code/<lang>/`、`notes/<lang>/` 即可。
+> 本仓库已附带 **linux 语言** 的起步示例，学习其他语言时，复制 `code/<lang>/`、`notes/<lang>/` 即可。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -18,9 +18,9 @@
 ```
 learn-template/
 ├── code/            # 练习代码，按语言分目录
-│   └── c/           #   C 示例（basics/ 放基础练习）
+│   └── linux/           #   C 示例（basics/ 放基础练习）
 ├── notes/           # 笔记，按语言分目录
-│   └── c/           #   C 知识点笔记
+│   └── linux/           #   C 知识点笔记
 ├── log/             # 学习记录（按日期，见 log/YYYY-MM-DD.md）
 ├── resources.md     # 书单 / 教程 / 文档链接
 ├── .gitignore
