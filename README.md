@@ -18,9 +18,9 @@
 ```
 learn-template/
 ├── code/            # 练习代码，按语言分目录
-│   └── linux/           #   C 示例（basics/ 放基础练习）
+│   └── linux/           #   linux示例（basics/ 放基础练习）
 ├── notes/           # 笔记，按语言分目录
-│   └── linux/           #   C 知识点笔记
+│   └── linux/           #   linux 知识点笔记
 ├── log/             # 学习记录（按日期，见 log/YYYY-MM-DD.md）
 ├── resources.md     # 书单 / 教程 / 文档链接
 ├── .gitignore
